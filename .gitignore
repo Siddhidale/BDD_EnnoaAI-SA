@@ -1,0 +1,8 @@
+# Dependencies (re-created with npm install / npm ci)
+node_modules/
+
+# Compiled output
+dist/
+
+# Secrets: test credentials live here, never commit it
+.env

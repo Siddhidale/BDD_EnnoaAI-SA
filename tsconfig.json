@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",              // Modern JS output; Node 24 supports it fully
+    "module": "commonjs",            // Module style that Cucumber + ts-node handle most simply
+    "moduleResolution": "node",
+    "strict": true,                  // Turn on all type-safety checks (catches bugs early)
+    "esModuleInterop": true,         // Lets us write: import dotenv from 'dotenv'
+    "resolveJsonModule": true,       // Lets us import JSON test data files
+    "skipLibCheck": true,            // Don't type-check inside node_modules (faster)
+    "forceConsistentCasingInFileNames": true, // Avoid Windows-vs-Linux (Jenkins) case bugs
+    "outDir": "dist",                // If we ever compile, output goes here
+    "types": ["node"]
+  },
+  "include": ["src/**/*.ts"]
+}
