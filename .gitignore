@@ -4,5 +4,16 @@ node_modules/
 # Compiled output
 dist/
 
-# Secrets: test credentials live here, never commit it
+# Secrets: test credentials live here, never commit them
 .env
+.env.*
+!.env.example
+
+# Saved login sessions (Playwright storageState): these contain live auth tokens
+.auth/
+
+# Test output: reports, screenshots, videos, traces
+reports/*
+!reports/.gitkeep
+test-results/
+playwright-report/

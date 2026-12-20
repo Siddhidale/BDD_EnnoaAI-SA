@@ -1,0 +1,6 @@
+{
+  // Tell the Cucumber VS Code extension where our features and step definitions are,
+  // so it can find step definitions and stop showing "Undefined step" warnings.
+  "cucumber.features": ["src/features/**/*.feature"],
+  "cucumber.glue": ["src/steps/**/*.ts", "src/support/**/*.ts"]
+}

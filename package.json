@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node scripts/run-tests.mjs",
+    "report": "node scripts/generate-report.mjs",
+    "typecheck": "tsc --noEmit"
   },
   "repository": {
     "type": "git",
@@ -19,7 +21,12 @@
   },
   "homepage": "https://github.com/Siddhidale/BDD_EnnoaAI-SA#readme",
   "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.11",
+    "dotenv": "^18.0.10",
+    "multiple-cucumber-html-reporter": "^4.7.1",
+    "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   }
 }
